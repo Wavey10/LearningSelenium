@@ -1,0 +1,21 @@
+<suite name="Test Suite" verbose="1" parallel="methods" thread-count="-2">
+    <test name ="Test Cases">
+        <parameter name="Name" value="Duck"></parameter>
+        <classes>
+            <class name ="testNG.ParallelTesting"/>
+        </classes>
+    </test>
+</suite>
+
+        <!-- <groups>-->
+        <!--            <run>-->
+        <!--                <exclude name="Lenovo"></exclude>-->
+        <!--                <exclude name="Apple"></exclude>-->
+        <!--            </run>-->
+        <!--        </groups>-->
+
+        <!--   <class name="testNG.DependenciesManagement"/>
+         <class name="testNG.PriorityDriveACar"/>
+         <class name="testNG.SampleTestCase"/>
+         <class name ="testNG.SkipaTestCase"/>
+        <class name ="testNG.ParameterizationExample"/>-->
