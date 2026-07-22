@@ -1,6 +1,7 @@
 package testNG;
 
 
+import org.testng.SkipException;
 import org.testng.annotations.Test;
 
 public class SampleTestCase
@@ -11,13 +12,14 @@ public class SampleTestCase
         System.out.println("Hi,this is my first testNG testcase");
     }
 
-    @Test
+    @Test(enabled = false)
     public void secondTestCase()
     {
         System.out.println("Hi,this is my second testNG testcase");
+        throw new SkipException("Skipping this test");
     }
 
-    @Test
+   /* @Test
     public void thirdTestCase()
     {
         System.out.println("Hi,this is my third testNG testcase");
@@ -35,5 +37,5 @@ public class SampleTestCase
         System.out.println("Hi,this is my fifth testNG testcase");
     }
 
-
+*/
 }

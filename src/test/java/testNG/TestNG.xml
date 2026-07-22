@@ -1,8 +1,11 @@
 <suite name="Test Suite" verbose="1" parallel="methods" thread-count="-2">
+    <listeners>
+        <listener class-name="testNG.ListenersExample"/>
+    </listeners>
     <test name ="Test Cases">
-        <parameter name="Name" value="Duck"></parameter>
+      <!--  <parameter name="Name" value="Duck"></parameter> -->
         <classes>
-            <class name ="testNG.ParallelTesting"/>
+            <class name ="testNG.SampleTestCase"/>
         </classes>
     </test>
 </suite>
