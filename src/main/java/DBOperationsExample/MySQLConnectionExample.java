@@ -1,4 +1,4 @@
-package SeleniumExamples;
+package DBOperationsExample;
 
 import java.sql.*;
 
